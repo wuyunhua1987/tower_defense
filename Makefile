@@ -2,7 +2,7 @@
 
 build:
 	@echo "Building WebAssembly module..."
-	@GOOS=js GOARCH=wasm go build -o web/main.wasm main.go
+	@GOOS=js GOARCH=wasm go build -o web/main.wasm .
 	@echo "Build complete."
 
 serve:
